@@ -55,6 +55,9 @@ final: prev: {
     proprietaryCodecs = true;
     enableWidevine = true;
   };
+  strongswan = prev.strongswan.overrideAttrs (old: {
+    configureFlags = (old.configureFlags or [ ]) ++ [ "--enable-ikev1" ];
+  });
   python3 =
     let
       pythonPackagesOverlays = (prev.pythonPackagesOverlays or [ ]) ++ [
