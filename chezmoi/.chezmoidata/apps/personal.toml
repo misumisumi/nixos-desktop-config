@@ -234,6 +234,10 @@ args = ["{env:HOME}/Documents/memopad"]
 command = "codebase-memory-mcp" # wrapped command made by me
 # Applied by `codebase-memory-mcp config set` (Nix activation and chezmoi script).
 # No env var or CLI flag exists for these keys; the value lives in ${CBM_CACHE_DIR}/_config.db.
+[apps.users.sumi.mcp.mcpServers.zotero-mcp]
+command = "zotero-mcp" # wrapped command made by me
+[apps.users.sumi.mcp.mcpServers.zotero-mcp.env]
+ZOTERO_LOCAL = "true"
 [apps.users.sumi.codebaseMemory]
 auto_index = true
 [apps.users.sumi.shell]

@@ -24,6 +24,8 @@ in
     enable = true;
     profiles."${user}" = {
       settings = {
+        # Local API (port 23119) used by zotero-mcp; GUI toggle only lives in prefs.js
+        "extensions.zotero.httpServer.localAPI.enabled" = true;
         "extensions.zotero.baseAttachmentPath" = "${config.xdg.userDirs.publicShare}/zotero";
         "extensions.zotero.automaticTags" = false; # disable automatic tags
         "extensions.zotero.autoRenameFiles.linked" = true;
@@ -37,6 +39,7 @@ in
         "extensions.zotmoov.subdirectory_string" = "{%w}";
       };
       extensions = with pkgs.zotero-addons; [
+        zotero-agent
         zotero-better-bibtex
         zotero-pdf-translate
         zotero-scipdf

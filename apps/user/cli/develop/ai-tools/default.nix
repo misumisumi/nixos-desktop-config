@@ -1,4 +1,5 @@
 {
+  inputs,
   lib,
   pkgs,
   config,
@@ -89,6 +90,7 @@ in
         mcpvault
         paper-search-mcp
         codebase-memory-mcp
+        zotero-mcp
       ];
     file = {
       ".copilot/mcp-config.json".text = toJSON {
