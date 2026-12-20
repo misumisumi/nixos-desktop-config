@@ -58,6 +58,13 @@ final: prev: {
   strongswan = prev.strongswan.overrideAttrs (old: {
     configureFlags = (old.configureFlags or [ ]) ++ [ "--enable-ikev1" ];
   });
+  haskellPackages = prev.haskellPackages.override {
+    overrides = _hself: hsuper: {
+      # NOTE: nixpkgs pins pandoc-crossref 0.3.21, which only supports pandoc 3.8.
+      # pandoc is currently 3.11, so use 0.3.25 (supports pandoc >=3.10 && <3.12).
+      pandoc-crossref = hsuper.pandoc-crossref_0_3_25;
+    };
+  };
   python3 =
     let
       pythonPackagesOverlays = (prev.pythonPackagesOverlays or [ ]) ++ [
