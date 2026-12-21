@@ -334,9 +334,6 @@ ABBR_TMPDIR = "${XDG_CACHE_HOME:-$HOME/.cache}/zsh-abbr/"
     "hlissner/zsh-autopair",
     "olets/zsh-abbr",
 ]
-"wait'1c' lucid" = [
-    "atload'. ./aichat.zsh' https://raw.githubusercontent.com/sigoden/aichat/refs/heads/main/scripts/completions/aichat.zsh",
-]
 [apps.users.ach18207ao.zsh.zinit.prezto]
 pmodules = ["helper", "spectrum"]
 [apps.users.ach18207ao.zsh.zinit.prezto.pmodulesWithModifier]
