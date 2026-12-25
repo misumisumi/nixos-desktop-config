@@ -60,7 +60,7 @@
           pskRaw = "ext:HOME";
           priority = 5;
         };
-        "ASUS_RT-AC85U_5G" = {
+        "SchoolLivingClub-home" = {
           pskRaw = "ext:LOGGE";
           priority = 6;
         };
