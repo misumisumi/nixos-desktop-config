@@ -5,6 +5,7 @@ with builtins;
     ../../../apps/color-theme/system/${head (split "-" colorTheme)}
     ../../../apps/system/carla
     ../../../apps/system/documentation
+    ../../../apps/system/mosh
     ../../../apps/system/nix-ld
     ../../../apps/system/paseo
     ../../../apps/system/pkgs

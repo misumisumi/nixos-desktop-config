@@ -47,6 +47,7 @@ in
         restore-vivaldi-config
         # develop
         inkscape
+        mosh # Mobile Shell
         (google-fonts.override {
           fonts = [
             "BIZUDMincho"

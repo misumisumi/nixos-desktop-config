@@ -7,6 +7,7 @@
 {
   home.packages = with pkgs; [
     moonlight-qt
+    mosh # Mobile Shell
   ];
   xresources = {
     extraConfig = "Xft.dpi:100";

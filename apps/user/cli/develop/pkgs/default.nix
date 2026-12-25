@@ -13,7 +13,6 @@ in
       android-tools # Android platform tools (adb, fastboot, etc.
       cloc # A program that counts lines of source code
       convmv # convert encoding
-      mosh # Mobile Shell
       unar # An archive unpacker program
       unzip # Extraction utility for archives compressed in .zip format
       wget # Downloader

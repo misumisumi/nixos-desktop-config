@@ -48,20 +48,12 @@
           from = 1714;
           to = 1764; # KDE-connect
         }
-        # {
-        #   from = 60000;
-        #   to = 60011; # Mosh
-        # }
       ];
       allowedTCPPortRanges = [
         {
           from = 1714;
           to = 1764; # KDE-connect
         }
-        # {
-        #   from = 60000;
-        #   to = 60011; # Mosh
-        # }
       ];
     };
     wg-quick = {
