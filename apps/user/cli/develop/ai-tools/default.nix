@@ -1,5 +1,4 @@
 {
-  inputs,
   lib,
   pkgs,
   config,
@@ -135,7 +134,6 @@ in
   };
   xdg.configFile = {
     "mcphub/servers.json".text = toJSON mcp;
-    "opencode/dcp.jsonc".source = getChezmoiFilePath "dot_config/opencode/dcp.jsonc";
     "opencode/plugins/cbm-augment.ts".source =
       pkgs.replaceVars ./codebase-memory-mcp/plugins/cbm-augment.ts
         {
